@@ -1,0 +1,60 @@
+-- Array
+
+    - An array is like a big container that can hold multiple values of the same data type.
+    - We can access the elements using Zero indexing
+    - We can modify the contents in place.
+    - If you try to access the elements which are out of range, C will throw a garbage value. (It will not throw an error)
+
+-- Pass arrays into functions:
+
+    - While passing array into function, the entire array is not copied into the function (like integers or floats or string variables)
+    - Instead, the address of the first element of the array is sent into the function. 
+    - Why? Because arrays are stored in contiguous memory blocks.
+    - For example, each integer is of 4 bytes. so the first memory address is let's say- 4000, the next element will be at address 4004, the next at 4008 and so on...
+
+    - So, if we make changes to elements inside a function, those changes are reflected inside the array i.e., outside the function (because we are passing the address of the elements- CALL BY REFERENCE)
+
+
+-- Difference between Character and String:
+
+   - A character is a single symbol enclosed in single quotes('A), while a string
+   is a sequence of characters enclosed in double quotes("ABC")
+
+-- Pointer
+
+    - A pointer is a variable that stores the memory of another variable.
+
+-- Types of memory allocations:
+
+    - Static Memory Allocation (We use a Stack for this)
+        - Stores local variables and function calls.
+        - Memory is managed automatically.
+        - It is fixed size, 
+        - It is fast
+        - It's memory is cleared when function ends
+
+   
+    - Dynamic Memory Allocation (We use a Heap for this)
+        - We have to control the memory manually.
+
+     Anology- Stack is Small boxes that opena nd close automatically and heap is a big warehouse where you decide when to rent space.
+
+-- Static Memory Allocation
+
+    - Static memory is stored in the stack or data segment depending on whether it is
+    local or global.
+    - When the function ends, the stack memory is cleared automatically.
+
+-- Call Stack:
+
+    - Whenever a function is running, all the variables declared are stored in a stack.
+    - WHen there is another function within the main function, when this 
+    function is running, the main function stops and all the variables of this function
+    are alloted a different call stack. Now, after executing the latter, the variables of the latter function are destroyed and the program jumps back to the earlier stack.
+    
+-- Heap
+
+
+
+
+
